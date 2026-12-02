@@ -1,0 +1,58 @@
+<svg width="1120" height="168" viewBox="0 0 1120 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core engineering focus areas: Critical Financial Systems, Full Stack and Edge SaaS, Applied AI and Agentic Engineering">
+  <!-- Card 1 -->
+  <rect x="0.5" y="0.5" width="356" height="167" rx="12" fill="#0f1117" stroke="rgba(244,245,247,0.12)" stroke-width="1"/>
+  <rect x="24" y="0.5" width="72" height="2" fill="#e89f43"/>
+  <text x="24" y="34" fill="#e89f43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">
+    CRITICAL FINANCIAL SYSTEMS
+  </text>
+  <text x="24" y="62" fill="#f4f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    High-Volume Banking &amp; Cloud
+  </text>
+  <text x="24" y="92" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    .NET &amp; VB.NET automations · Control-M
+  </text>
+  <text x="24" y="114" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Java Spring Boot · Apache Kafka · SQS/SNS
+  </text>
+  <text x="24" y="136" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    AWS ECS · DynamoDB · Glue · Datadog · Grafana
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="382" y="0.5" width="356" height="167" rx="12" fill="#0f1117" stroke="rgba(244,245,247,0.12)" stroke-width="1"/>
+  <rect x="406" y="0.5" width="72" height="2" fill="#e89f43"/>
+  <text x="406" y="34" fill="#e89f43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">
+    FULL STACK &amp; EDGE SAAS
+  </text>
+  <text x="406" y="62" fill="#f4f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    Multi-Tenant Web Platforms
+  </text>
+  <text x="406" y="92" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Angular · Next.js · React · Vue · TypeScript
+  </text>
+  <text x="406" y="114" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    NestJS · Fastify · PostgreSQL · Drizzle &amp; EF Core
+  </text>
+  <text x="406" y="136" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Cloudflare Workers, D1 &amp; Queues · 2FA · RBAC
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="763.5" y="0.5" width="356" height="167" rx="12" fill="#0f1117" stroke="rgba(244,245,247,0.12)" stroke-width="1"/>
+  <rect x="787.5" y="0.5" width="72" height="2" fill="#e89f43"/>
+  <text x="787.5" y="34" fill="#e89f43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">
+    APPLIED AI &amp; AGENTIC OPS
+  </text>
+  <text x="787.5" y="62" fill="#f4f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    RAG, Guardrails &amp; Subagents
+  </text>
+  <text x="787.5" y="92" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Local SQLite FTS5/BM25 &amp; Vector RAG
+  </text>
+  <text x="787.5" y="114" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Google Gemini Multimodal · Deterministic Guardrails
+  </text>
+  <text x="787.5" y="136" fill="#98a2b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    Multi-Subagent Orchestration · MCP · Worktrees
+  </text>
+</svg>
