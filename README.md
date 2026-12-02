@@ -1,71 +1,44 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+### Hi, I'm Breno Fortunato
 
-![Profile Views](http://estruyf-github.azurewebsites.net/api/VisitorHit?user=YatoEbisu&repo=YatoEbisu&countColor=PaleVioletRed)
+**Full Stack Software Engineer** based in Uberlândia, MG, Brazil. Since 2019, I have been building and supporting high-volume critical financial systems, cloud-native event-driven architectures, multi-tenant Edge SaaS platforms, and applied AI engineering workflows.
 
-```csharp
-System.Console.WriteLine("Hello");
-```
+Currently at **NTT DATA** (allocated to **Itaú Unibanco**), previously at **Linksis** and **Banco Modal**.
 
-<br/>
+---
 
-> Desenvolvedor .NET, com experiência em trabalho em equipe e nas tecnologias .NET CORE, ASP.NET CORE, PostgreSQL, HTML, CSS e JS com JQuery.
+### Focus Areas
 
+- **Critical Financial Systems & Cloud:** High-volume on-premises automations (`.NET`, `VB.NET`, `Control-M`, Mainframe) and AWS cloud-native microservices (`Java / Spring Boot`, `Angular`, `Apache Kafka`, `AWS SQS/SNS`, `ECS`, `DynamoDB`, `Lambda`, `Glue Jobs`, `Athena`, `SQL Server`, `Datadog`, `Splunk`, `Grafana`).
+- **Multi-Tenant SaaS & Edge Platforms:** Control planes with PULL licensing and kill-switch governance, `RBAC`, `2FA TOTP`, idempotent billing webhooks (`Stripe` & `Asaas`), and multi-tenant CRMs using `Next.js`, `React`, `NestJS`, `Cloudflare Workers / Pages / D1 / Queues`, `PostgreSQL`, and `Drizzle ORM`.
+- **Applied AI & Agentic Engineering:** Local zero-dependency lexical RAG and static code indexing (`SQLite FTS5/BM25`), multimodal AI pipelines (`Google Gemini Vision & Audio`), deterministic guardrails, `MCP`, and multi-subagent orchestration in isolated `git worktrees`.
 
-<br/>
-<br/>
+---
 
-## 🛠 Linguagens & ferramentas
+### Selected Engineering Systems
 
-<br/>
+| System | Summary | Core Stack |
+| --- | --- | --- |
+| **[`subagent-monitor`](https://github.com/YatoEbisu/subagent-monitor)** | Real-time visual subagent monitor and DAG execution graph plugin for Google Antigravity. | `JavaScript` `DAG Visualization` `Agent Tooling` |
+| **Atlas (Engineering Agent)** | Zero-dependency local RAG (`Python stdlib` + `SQLite FTS5/BM25` + `SHA-256`) and compilation-free static pub/sub code index (`@KafkaListener`, `@SqsListener`, `@FeignClient`) achieving top-1 in 10/12 queries with ~8x smaller output than `grep`. | `Python` `SQLite FTS5` `PreToolUse Hooks` `Subagents` |
+| **Autonomous SDLC Orchestrator** | End-to-end GitHub Projects V2 issue & PR review orchestrator with zero-token pre-execution gates, serialized ledger + SQLite `executions.db` delivery proof, 26-command deterministic GraphQL CLI, and isolated `git worktree` multi-agent execution. | `Python` `Hermes Agent` `GitHub GraphQL` `Git Worktrees` |
+| **Auto Catalog & Control Plane** | Edge SaaS ecosystem pairing automotive digital storefronts and a centralized Control Plane governing PULL licensing, kill-switch, `2FA TOTP`, `RBAC`, audit trails, and idempotent `Stripe` / `Asaas` webhooks. | `Next.js` `Cloudflare Workers & D1` `Drizzle` `BetterAuth` |
+| **CaptLeads (3-Service Pipeline)** | Distributed 3-service multimodal AI ecosystem combining durable 6-step `Inngest` workflows + `Gemini Vision`, sequential `Cloudflare Queues` (`concurrency=1`) rate-shaping with status callbacks, and a stateful `Fastify v5` conversational agent with `OGG/Opus` audio comprehension and human handover. | `Next.js` `Inngest` `Cloudflare Queues` `Fastify v5` `PostgreSQL` `Gemini` |
+| **MotorHub** | Multi-tenant automotive catalog backend built in layered Clean Architecture with subdomain tenant isolation, `JWT`, `Stripe` billing, and `Serilog`. | `.NET 8` `Clean Architecture` `EF Core` `Stripe` |
 
-<code><img height="32" src="https://seeklogo.com/images/C/c-sharp-c-logo-02F17714BA-seeklogo.com.png" alt="c"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML5"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" alt="Bootstrap"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Nodejs"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png" alt="Angular"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="MySQL"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostegreSQL"/></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
+---
 
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-  <code><img height="32" src="https://user-images.githubusercontent.com/674621/71187801-14e60a80-2280-11ea-94c9-e56576f76baf.png" alt="Visual Studio Code"/></code>
-  <code><img height="32" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Visual_Studio_2017_Logo.svg/1200px-Visual_Studio_2017_Logo.svg.png" alt="Visual Studio"/></code>
-     <code><img height="32" src="https://seeklogo.com/images/P/postman-logo-F43375A2EB-seeklogo.com.png" alt="Postman"/></code>
-<br/>
-<br/>
-<br/>
-<br/>
+### Technical Stack
 
+| Domain | Technologies |
+| --- | --- |
+| **Backend & Architecture** | `C#` `.NET 8` `.NET Framework` `ASP.NET Core` `VB.NET` `Java (Spring Boot)` `NestJS` `Node.js` `Fastify` `Python` `Clean & Hexagonal Architecture` `REST & SOAP` `EF Core` `Dapper` `TypeORM` `Drizzle ORM` |
+| **Frontend** | `Angular` `Next.js` `React` `Vue.js` `TypeScript` `Tailwind CSS` `Design Systems` `Razor Pages` |
+| **Cloud, Edge & Data** | `AWS (ECS, Lambda, SQS/SNS, Glue Jobs, Athena, DynamoDB, Step Functions, Aurora)` `Cloudflare (Workers, Pages, D1, Queues)` `Azure DevOps` `Terraform` `Apache Kafka` `RabbitMQ` `SQL Server` `PostgreSQL` `MySQL` `Redis` |
+| **AI, Observability & QA** | `RAG (SQLite FTS5/BM25 & Vector)` `Subagent Orchestration` `MCP` `Context Engineering` `Google Gemini` `Datadog` `Splunk` `Grafana` `Docker` `GitHub Actions` `Control-M` `Playwright` `Vitest` `xUnit` |
 
+---
 
-## ⭐ Informações sobre minha conta GitHub
- <br/>
-<p align="center">
-<a href="https://github.com/YatoEbisu">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=YatoEbisu&theme=dracula"/>
-</a>
-</p> 
+### Connect
 
-<p align="center">
-<a href="https://github.com/YatoEbisu">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/?username=YatoEbisu&theme=dracula&count_private=true&show_icons=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YatoEbisu&theme=dracula&layout=compact&langs_count=8"/>
-</a>
-</p>
-
-<br/>
-<br/>
-
-##   🤝 Contato
-<a href="mailto:BrenoSilvaFortunato@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/breno-fortunato/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/YatoEbisu"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://api.whatsapp.com/send?text=Olá&phone=+5534991794987"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-
-
-
-
-
+- **LinkedIn:** [linkedin.com/in/breno-fortunato](https://www.linkedin.com/in/breno-fortunato/)
+- **Email:** [brenosilvafortunato@gmail.com](mailto:brenosilvafortunato@gmail.com)
