@@ -21,7 +21,7 @@ Software engineer since **2019** focused on **high-volume critical financial sys
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,nodejs,nestjs,python,angular,nextjs,react,vue,tailwind&perline=13&theme=dark" alt="Backend and Frontend Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,nodejs,python,angular,nextjs,react,vue,tailwind&perline=12&theme=dark" alt="Backend and Frontend Stack" />
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,cloudflare,azure,kafka,rabbitmq,postgres,mysql,redis,dynamodb,sqlite,docker,githubactions,terraform,grafana&perline=14&theme=dark" alt="Cloud, Messaging, Data and Observability Stack" />
